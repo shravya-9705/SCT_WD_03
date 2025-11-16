@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuizMaster — Quiz</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="page-quiz">
+  <div class="topbar">
+    <div class="brand">QuizMaster</div>
+    <div id="userInfo" class="user-info"></div>
+  </div>
+
+  <main class="panel narrow">
+    <div class="progress-wrap"><div id="progress" class="progress"></div></div>
+
+    <div class="question-card">
+      <div class="qhead">
+        <div id="counter">Q 1 / 10</div>
+        <div id="topicName" class="muted">Topic</div>
+      </div>
+
+      <h3 id="questionText" class="question-text">Question text</h3>
+      <div id="choices" class="choices" role="group" aria-labelledby="questionText"></div>
+
+      <div class="controls">
+        <button id="prev" class="btn outline">Previous</button>
+        <div class="controls-right">
+          <button id="clear" class="btn muted">Clear</button>
+          <button id="next" class="btn">Next</button>
+          <button id="submit" class="btn neon primary">Submit</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">Made with ♥ — QuizMaster</footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>

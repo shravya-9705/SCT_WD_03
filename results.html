@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuizMaster — Results</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="page-results">
+  <div class="topbar">
+    <div class="brand">QuizMaster</div>
+    <div id="userInfo" class="user-info"></div>
+  </div>
+
+  <main class="panel">
+    <h1 class="screen-title">Quiz Completed!</h1>
+    <div id="resTopic" class="muted">Topic</div>
+
+    <div class="score-area">
+      <div id="scoreLarge" class="score-large">0/10</div>
+      <div id="percent" class="percent">0.00%</div>
+      <div id="performance" class="performance">Need Improvement</div>
+    </div>
+
+    <div class="result-actions">
+      <button id="downloadResults" class="btn outline">Download Results</button>
+      <button id="retake" class="btn muted">Take Another Quiz</button>
+      <button id="homeBtn" class="btn neon primary">Home</button>
+    </div>
+
+    <h3 class="section-title">Detailed Results</h3>
+    <div id="detailed" class="details"></div>
+  </main>
+
+  <footer class="footer">Made with ♥ — QuizMaster</footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
